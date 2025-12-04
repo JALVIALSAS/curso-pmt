@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El ABC del PMT - Plan de Manejo de Tránsito</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Navegación -->
+        <nav class="navbar">
+            <div class="navbar-container">
+                <div class="logo">
+                    <h1>ABC del PMT</h1>
+                    <p class="subtitle">Plan de Manejo de Tránsito</p>
+                </div>
+                <div class="nav-menu">
+                    <button class="nav-btn active" data-section="inicio">Inicio</button>
+                    <button class="nav-btn" data-section="modulos">Módulos</button>
+                    <button class="nav-btn" data-section="glosario">Glosario</button>
+                    <button class="nav-btn" data-section="recursos">Recursos</button>
+                    <button class="nav-btn" data-section="contacto">Contacto</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Sección de Inicio -->
+        <section id="inicio" class="section active">
+            <div class="section-content">
+                <div class="hero">
+                    <h1>Bienvenido al ABC del Plan de Manejo de Tránsito</h1>
+                    <p class="lead">Aprende todo lo que necesitas saber sobre la implementación adecuada de PMT</p>
+                </div>
+
+                <div class="company-info">
+                    <div class="info-box">
+                        <h2>Desarrollado por</h2>
+                        <p class="company-name">JAL VIAL SAS</p>
+                        <p class="company-desc">Especialistas en soluciones de tránsito y movilidad urbana</p>
+                    </div>
+                </div>
+
+                <div class="welcome-content">
+                    <div class="welcome-card">
+                        <h3>¿Qué es el PMT?</h3>
+                        <p>El Plan de Manejo de Tránsito (PMT) es un conjunto de medidas y estrategias destinadas a optimizar la circulación vehicular y garantizar la seguridad en proyectos de construcción, eventos especiales o en zonas urbanas.</p>
+                    </div>
+
+                    <div class="welcome-card">
+                        <h3>Objetivo del Curso</h3>
+                        <p>Concientizar a usuarios y clientes en general sobre la adecuada implementación de los PMT y sus detalles técnicos, normativos y operacionales.</p>
+                    </div>
+
+                    <div class="welcome-card">
+                        <h3>¿A quién va dirigido?</h3>
+                        <p>Este curso está diseñado para profesionales, empresas constructoras, autoridades de tránsito, consultores y ciudadanos interesados en mejorar la movilidad urbana.</p>
+                    </div>
+                </div>
+
+                <div class="cta-section">
+                    <button class="cta-btn" onclick="scrollToModulos()">Comenzar el Curso</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Módulos -->
+        <section id="modulos" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Módulos del Curso</h2>
+                
+                <div class="modules-container">
+                    <!-- Módulo 1 -->
+                    <div class="module-card" data-module="1">
+                        <div class="module-header">
+                            <h3>Módulo 1: Conceptos Fundamentales</h3>
+                            <span class="module-progress">0%</span>
+                        </div>
+                        <p class="module-desc">Introducción a los conceptos básicos del PMT, definiciones y importancia en la ciudad.</p>
+                        <button class="btn-module" onclick="openModule(1)">Ver Contenido</button>
+                    </div>
+
+                    <!-- Módulo 2 -->
+                    <div class="module-card" data-module="2">
+                        <div class="module-header">
+                            <h3>Módulo 2: Normativa y Regulaciones</h3>
+                            <span class="module-progress">0%</span>
+                        </div>
+                        <p class="module-desc">Marcos normativos nacionales e internacionales que rigen la implementación de PMT.</p>
+                        <button class="btn-module" onclick="openModule(2)">Ver Contenido</button>
+                    </div>
+
+                    <!-- Módulo 3 -->
+                    <div class="module-card" data-module="3">
+                        <div class="module-header">
+                            <h3>Módulo 3: Señalización y Dispositivos</h3>
+                            <span class="module-progress">0%</span>
+                        </div>
+                        <p class="module-desc">Tipos de señales, dispositivos de control y su correcta utilización en PMT.</p>
+                        <button class="btn-module" onclick="openModule(3)">Ver Contenido</button>
+                    </div>
+
+                    <!-- Módulo 4 -->
+                    <div class="module-card" data-module="4">
+                        <div class="module-header">
+                            <h3>Módulo 4: Implementación Práctica</h3>
+                            <span class="module-progress">0%</span>
+                        </div>
+                        <p class="module-desc">Pasos prácticos para implementar un PMT efectivo en diferentes contextos.</p>
+                        <button class="btn-module" onclick="openModule(4)">Ver Contenido</button>
+                    </div>
+
+                    <!-- Módulo 5 -->
+                    <div class="module-card" data-module="5">
+                        <div class="module-header">
+                            <h3>Módulo 5: Casos de Estudio</h3>
+                            <span class="module-progress">0%</span>
+                        </div>
+                        <p class="module-desc">Análisis de casos reales de implementación exitosa de PMT en diferentes ciudades.</p>
+                        <button class="btn-module" onclick="openModule(5)">Ver Contenido</button>
+                    </div>
+
+                    <!-- Módulo 6 -->
+                    <div class="module-card" data-module="6">
+                        <div class="module-header">
+                            <h3>Módulo 6: Evaluación y Monitoreo</h3>
+                            <span class="module-progress">0%</span>
+                        </div>
+                        <p class="module-desc">Metodologías para evaluar la efectividad y monitorear el desempeño de un PMT.</p>
+                        <button class="btn-module" onclick="openModule(6)">Ver Contenido</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Modal para Contenido de Módulos -->
+        <div id="moduleModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModule()">&times;</span>
+                <div id="moduleBody"></div>
+            </div>
+        </div>
+
+        <!-- Sección de Glosario -->
+        <section id="glosario" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Glosario de Términos</h2>
+                
+                <div class="search-box">
+                    <input type="text" id="searchGlosario" placeholder="Buscar término..." onkeyup="filterGlosario()">
+                </div>
+
+                <div class="glossary-container">
+                    <div class="glossary-item">
+                        <h4>Plan de Manejo de Tránsito (PMT)</h4>
+                        <p>Conjunto de medidas y estrategias para optimizar la circulación vehicular y garantizar la seguridad en zonas específicas.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Señalización Temporal</h4>
+                        <p>Señales y dispositivos instalados temporalmente para dirigir el tránsito en circunstancias especiales.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Vía Alterna</h4>
+                        <p>Ruta designada para desviar el tránsito cuando hay restricciones en vías principales.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Capacidad Vial</h4>
+                        <p>Número máximo de vehículos que puede soportar una vía en condiciones específicas.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Congestión Vehicular</h4>
+                        <p>Estado de saturación en el flujo vehicular que reduce significativamente la velocidad de circulación.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Flujo Vehicular</h4>
+                        <p>Movimiento continuo de vehículos a través de una vía o intersección.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Semáforo Adaptativo</h4>
+                        <p>Sistema de control de tráfico que ajusta los tiempos de luz según el volumen vehicular real.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Dispositivos de Contención</h4>
+                        <p>Elementos físicos como vallas, conos y barreras para controlar y dirigir el tránsito.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Impacto Vial</h4>
+                        <p>Consecuencias que una actividad causa en el sistema de circulación vehicular de una zona.</p>
+                    </div>
+
+                    <div class="glossary-item">
+                        <h4>Movilidad Urbana</h4>
+                        <p>Sistema de desplazamiento de personas y bienes dentro de las ciudades de manera sostenible y eficiente.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Recursos -->
+        <section id="recursos" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Recursos Descargables</h2>
+                
+                <div class="recursos-grid">
+                    <div class="recurso-card">
+                        <div class="recurso-icon">📋</div>
+                        <h3>Checklist de Implementación</h3>
+                        <p>Lista completa de verificación para implementar un PMT correctamente.</p>
+                        <button class="btn-resource" onclick="downloadResource('checklist')">Descargar</button>
+                    </div>
+
+                    <div class="recurso-card">
+                        <div class="recurso-icon">📊</div>
+                        <h3>Plantilla de Análisis</h3>
+                        <p>Formato para analizar el impacto vial de tu proyecto.</p>
+                        <button class="btn-resource" onclick="downloadResource('analisis')">Descargar</button>
+                    </div>
+
+                    <div class="recurso-card">
+                        <div class="recurso-icon">🎨</div>
+                        <h3>Guía de Señalización</h3>
+                        <p>Manual completo sobre tipos de señales y su aplicación.</p>
+                        <button class="btn-resource" onclick="downloadResource('senales')">Descargar</button>
+                    </div>
+
+                    <div class="recurso-card">
+                        <div class="recurso-icon">📝</div>
+                        <h3>Ejemplos de PMT</h3>
+                        <p>Documentos ejemplo de planes implementados exitosamente.</p>
+                        <button class="btn-resource" onclick="downloadResource('ejemplos')">Descargar</button>
+                    </div>
+
+                    <div class="recurso-card">
+                        <div class="recurso-icon">🗺️</div>
+                        <h3>Mapas de Rutas</h3>
+                        <p>Herramientas para mapear vías alternas y desvíos.</p>
+                        <button class="btn-resource" onclick="downloadResource('mapas')">Descargar</button>
+                    </div>
+
+                    <div class="recurso-card">
+                        <div class="recurso-icon">📖</div>
+                        <h3>Normativa Completa</h3>
+                        <p>Recopilación de regulaciones aplicables a PMT.</p>
+                        <button class="btn-resource" onclick="downloadResource('normativa')">Descargar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección de Contacto -->
+        <section id="contacto" class="section">
+            <div class="section-content">
+                <h2 class="section-title">Contacto</h2>
+                
+                <div class="contacto-container">
+                    <div class="contacto-info">
+                        <h3>JAL VIAL SAS</h3>
+                        <p>Especialistas en soluciones de tránsito y movilidad urbana</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <span class="icon">📍</span>
+                                <div>
+                                    <h4>Ubicación</h4>
+                                    <p>Colombia</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <span class="icon">📧</span>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@jalvial.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <span class="icon">📱</span>
+                                <div>
+                                    <h4>Teléfono</h4>
+                                    <p>+57 (1) 123 4567</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <span class="icon">🌐</span>
+                                <div>
+                                    <h4>Sitio Web</h4>
+                                    <p>www.jalvial.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contacto-form" onsubmit="submitForm(event)">
+                        <h3>Envíanos un Mensaje</h3>
+                        
+                        <div class="form-group">
+                            <label for="nombre">Nombre</label>
+                            <input type="text" id="nombre" name="nombre" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="asunto">Asunto</label>
+                            <input type="text" id="asunto" name="asunto" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Mensaje</label>
+                            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2025 JAL VIAL SAS. Todos los derechos reservados.</p>
+                <p>El ABC del Plan de Manejo de Tránsito | Educación en Movilidad Urbana</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
